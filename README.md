@@ -6,7 +6,7 @@ A native SwiftUI first pass based on the Velvet Hours couples-game context: The 
 
 This project includes a Codemagic workflow for an unsigned iOS Simulator build. It does not require your own Mac or iPhone.
 
-1. Create a GitHub repository and upload the contents of this folder to its root. Keep codemagic.yaml next to VelvetHours.xcodeproj.
+1. Keep codemagic.yaml and the VelvetHours.xcodeproj bundle at the repository root. The Swift files belong in the VelvetHours folder.
 2. Create/sign in to Codemagic, connect that GitHub repository, and add it as an app.
 3. Start the velvet-hours-simulator workflow.
 4. When the build completes, use Quick Launch beside the .app artifact to open the app in Codemagic’s browser simulator.
